@@ -1,0 +1,95 @@
+.founder-page .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.founder-jump,
+.founder-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.founder-jump a,
+.founder-filter-buttons button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.founder-jump a:hover,
+.founder-jump a[aria-current="location"],
+.founder-filter-buttons button:hover,
+.founder-filter-buttons button[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.founder-jump a:focus-visible,
+.founder-filter-buttons button:focus-visible,
+.founder-assignment summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.founder-assignment {
+  border: 1px solid var(--card-border);
+  border-radius: 0.85rem;
+  background: var(--card-bg);
+}
+
+.founder-assignment summary {
+  padding: 0.65rem 0.85rem;
+  border-radius: inherit;
+  cursor: pointer;
+}
+
+.founder-assignment summary::marker {
+  color: var(--primary);
+}
+
+.founder-assignment summary span + span {
+  display: block;
+  padding-left: 1rem;
+  margin-top: 0.2rem;
+}
+
+.founder-assignment p {
+  padding: 0 0.85rem 0.75rem;
+}
+
+.founder-filters {
+  margin-bottom: 1rem;
+}
+
+.founder-filters [role="status"] {
+  margin-top: 0.6rem;
+}
+
+.founder-recognition-list li {
+  margin: 0.45rem 0;
+}
+
+@media print {
+  .founder-jump,
+  .founder-filters,
+  .founder-assignment summary::marker {
+    display: none !important;
+  }
+
+  .founder-recognition-list li[hidden] {
+    display: list-item !important;
+  }
+
+  .founder-assignment::details-content {
+    content-visibility: visible !important;
+  }
+}
